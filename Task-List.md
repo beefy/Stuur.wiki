@@ -6,6 +6,7 @@
 	-title cut-off bug
 	-bing/hangouts picture API
 		-make sure to give credit to photographer
+	-send/receive message animation
 
 # week 9/week 10 weekend:
 ### finish backend
