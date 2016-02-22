@@ -4,6 +4,7 @@
 	-friends list page
 	-settings page
 	-title cut-off bug
+        -title switch between friends/local/global
 	-bing/hangouts picture API
 		-make sure to give credit to photographer
 	-send/receive message animation
@@ -19,6 +20,8 @@
 	-make new user if not made
 	-add friends in database
 	-send/recieve messages
+        -parse profanity based on settings
+        -store settings locally 
 
 # week 10/finals weekend:
 ### publish
