@@ -12,7 +12,7 @@
 	-friends table structure
 	-local/friend groups
 	-device id instead of user id
-### -connect with frontend
+### connect with frontend
 	-get device id
 	-get/update location on app startup
 	-make new user if not made
