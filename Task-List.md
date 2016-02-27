@@ -1,10 +1,8 @@
 # week 8/week 9 weekend:
 ### GUI development
-	-memory leak problem
-	-friends list page
+	-make "add friend" button better
+	-scroll "friend list" listviews together
 	-settings page
-	-title cut-off bug
-        -title switch between friends/local/global
 	-bing/hangouts picture API
 		-make sure to give credit to photographer
 	-send/receive message animation
