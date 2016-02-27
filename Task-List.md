@@ -1,7 +1,7 @@
 # week 8/week 9 weekend:
 ### GUI development
 	-make "add friend" button better
-	-scroll "friend list" listviews together
+	-scroll "friend list" listviews together (or make it one custom listview)
 	-settings page
 	-bing/hangouts picture API
 		-make sure to give credit to photographer
