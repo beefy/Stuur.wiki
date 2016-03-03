@@ -23,6 +23,4 @@
 
 # week 10/finals weekend:
 ### publish
-	-find java spring.io & mysql hosting service
-	-connect to API with live url (implement oauth)
 	-play store
