@@ -13,7 +13,8 @@
 
 ## Kindof Hard
 	-dynamic background picture w/ credit
-		-fetch top post from a reddit sub?
+		-/r/EarthPorn
+		-link to thread from icon in corner
 	-custom listview object for friend list
 	-shake animation on a custom dialog (for when you enter an invalid user key in the friends list)
 
