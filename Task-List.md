@@ -1,26 +1,24 @@
-# week 8/week 9 weekend:
-### GUI development
-	-make "add friend" button better
-	-scroll "friend list" listviews together (or make it one custom listview)
-	-settings page
-	-bing/hangouts picture API
-		-make sure to give credit to photographer
-### Complete Profanity Database
+## Easy Tasks
+	-filter profanity database for non-swear words
+	-add to profanity database
+	-reverse send animation for receive animation
+	-implement send and receive API endpoints in app
 
-# week 9/week 10 weekend:
-### finish backend
-	-friends table structure
-	-local/friend groups
-	-device id instead of user id
-### connect with frontend
-	-get device id
-	-get/update location on app startup
-	-make new user if not made
-	-add friends in database
-	-send/recieve messages
-        -parse profanity based on settings
-        -store settings locally 
+## Slightly harder
+	-get location from app (no wunderground)
+	-get deviceid from app
+	-make settings page
+		-Show user's key
+		-profanity sensor options
 
-# week 10/finals weekend:
-### publish
-	-play store
+## Kindof Hard
+	-dynamic background picture w/ credit
+		-fetch top post from a reddit sub?
+	-custom listview object for friend list
+	-shake animation on a custom dialog (for when you enter an invalid user key in the friends list)
+
+## Eventually we have to
+	-check if new user on app startup (if so, add user in DB)
+	-Offensive tag on receiving message
+	-send messages to different groups (friends, local, global)
+	-store user profanity settings in DB
