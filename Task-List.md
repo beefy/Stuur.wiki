@@ -23,3 +23,4 @@
 	-send messages to different groups (friends, local, global)
 	-store user profanity settings in DB
 	-push notifications
+	-icon
