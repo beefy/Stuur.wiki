@@ -19,6 +19,6 @@
 
 ## Eventually we have to
 	-check if new user on app startup (if so, add user in DB)
-	-Offensive tag on receiving message
+	-offensive tag on receiving message
 	-send messages to different groups (friends, local, global)
 	-store user profanity settings in DB
