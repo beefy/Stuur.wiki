@@ -21,4 +21,4 @@
 	-offensive tag on receiving message
 	-store user profanity settings in DB
 	-push notifications
-	-make icon
+	-finish/implement icon
