@@ -7,7 +7,13 @@
 	-get deviceid from app
 	-make settings page
 		-Show user's key
-		-profanity sensor options
+		-profanity(full vs partial) sensor options
+		-block offensive user
+		-cute censor
+		-synonym censor
+		-emoji censor
+		-I'm offensive
+		-grawlixes
 
 ## Kindof Hard
 	-dynamic background picture w/ credit
