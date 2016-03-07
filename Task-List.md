@@ -4,7 +4,6 @@
 
 ## Slightly harder
 	-get location from app (no wunderground)
-	-get deviceid from app
 	-make settings page
 		-Show user's key
 		-profanity(full vs partial) sensor options
