@@ -13,6 +13,7 @@
 		-emoji censor
 		-I'm offensive
 		-grawlixes
+	-be able to send/receive emoji's (maybe a problem with unicode 32 bit vs 16 bit)
 
 ## Kindof Hard
 	-dynamic background picture w/ credit
