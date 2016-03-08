@@ -17,8 +17,7 @@
 	-dynamic background picture w/ credit
 		-/r/EarthPorn
 		-link to thread from icon in corner
-	-custom listview object for friend list
-		-get adding/removing friends to work
+	-get adding/removing friends to work
 	-shake animation on a custom dialog (for when you enter an invalid user key in the friends list)
 
 ## Eventually we have to
