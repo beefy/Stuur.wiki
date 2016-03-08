@@ -5,13 +5,12 @@
 ## Slightly harder
 	-make settings page
 		-Show user's key
-		-profanity(full vs partial) sensor options
-		-block offensive user
-		-emoji censor
 		-I'm offensive
-		-grawlixes
+		-block profanity
+		-block offensive user
+		-profanity censor levels (full, partial, or none)
+		-profanity censor options (grawlix, star, or emoji)
 	-be able to send/receive emoji's (maybe a problem with unicode 32 bit vs 16 bit)
-        -problem sending ' character
 
 
 ## Kindof Hard
