@@ -14,11 +14,8 @@
 
 
 ## Kindof Hard
-	-dynamic background picture w/ credit
-		-/r/EarthPorn
-		-link to thread from icon in corner
-	-get adding/removing friends to work
-	-shake animation on a custom dialog (for when you enter an invalid user key in the friends list)
+	-get free to use wallpapers and cycle through them
+	-get adding/removing friends to work in frontend
 
 ## Eventually we have to
 	-offensive tag on receiving message
@@ -28,3 +25,6 @@
 	-cute censor
 	-synonym censor
 	-pull down to refresh page
+	-dynamic background picture w/ credit
+		-/r/EarthPorn
+		-link to thread from icon in corner
