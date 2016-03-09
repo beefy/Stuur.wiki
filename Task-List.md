@@ -1,27 +1,17 @@
-## Easy Tasks
-	-filter profanity database for non-swear words
+
 	-add to profanity database
 
-## Slightly harder
 	-make settings page
-		-Show user's key
-		-I'm offensive
-		-block profanity
-		-block offensive user
 		-profanity censor levels (full, partial, or none)
 		-profanity censor options (grawlix, star, or emoji)
+	-get adding/removing/editing friends to work in frontend
 	-be able to send/receive emoji's (maybe a problem with unicode 32 bit vs 16 bit)
-
-
-## Kindof Hard
+        -save things for reopening (settings, leftover messages)
 	-get free to use wallpapers and cycle through them
-	-get adding/removing friends to work in frontend
-
-## Eventually we have to
-	-offensive tag on receiving message
-	-store user profanity settings in DB
 
 ## Saving for v2
+	-block messages that contain profanity
+        -offensive flag/block offensive users
 	-cute censor
 	-synonym censor
 	-pull down to refresh page
