@@ -6,6 +6,7 @@
 		-profanity censor options (grawlix, star, or emoji)
 	-get adding/removing/editing friends to work in frontend
 	-be able to send/receive emoji's (maybe a problem with unicode 32 bit vs 16 bit)
+	-switch friends receiving/sending
 	-save things for reopening (settings, leftover messages)
 	-get free to use wallpapers and cycle through them
 
