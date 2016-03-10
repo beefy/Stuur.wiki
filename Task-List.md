@@ -1,7 +1,7 @@
 
 	-add to profanity database
 
-	-sqlite (settings, friend nicknames, un-received messages)
+	-sharedpreferences (settings, friend nicknames, un-received messages)
 	-get adding/removing/editing friends to work in frontend
 	-be able to send/receive emoji's (maybe a problem with unicode 32 bit vs 16 bit)
 	-switch friends receiving/sending
