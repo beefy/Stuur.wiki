@@ -1,13 +1,10 @@
 
 	-add to profanity database
 
-	-make settings page
-		-profanity censor levels (full, partial, or none)
-		-profanity censor options (grawlix, star, or emoji)
+	-sqlite (settings, friend nicknames, un-received messages)
 	-get adding/removing/editing friends to work in frontend
 	-be able to send/receive emoji's (maybe a problem with unicode 32 bit vs 16 bit)
 	-switch friends receiving/sending
-	-save things for reopening (settings, leftover messages)
 	-get free to use wallpapers and cycle through them
 
 ## Saving for v2
