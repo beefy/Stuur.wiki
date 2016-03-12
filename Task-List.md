@@ -1,3 +1,4 @@
+	-test for running app with no internet
 	-sharedpreferences (friend nicknames, un-received messages)
 	-be able to send/receive emoji's (maybe a problem with unicode 32 bit vs 16 bit)
 	-get free to use wallpapers and cycle through them
