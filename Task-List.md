@@ -3,6 +3,8 @@
 	-get free to use wallpapers and cycle through them
 
 ## Saving for v2
+	-more wallpapers
+	-API bot/spam prevention
 	-block messages that contain profanity
         -offensive flag/block offensive users
 	-cute censor
